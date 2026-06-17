@@ -132,13 +132,3 @@ Built as part of a Google GenAI Agents learning journey.
 
 ---
 
-# 💡 Why this version is better
-
-✔ No heavy CLI noise
-✔ No deployment confusion
-✔ Clear architecture explanation
-✔ Recruiter-friendly
-✔ Focuses on *what you built*, not tooling complexity
-
----
-
