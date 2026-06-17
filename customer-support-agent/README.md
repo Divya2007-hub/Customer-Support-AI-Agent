@@ -1,3 +1,5 @@
+# 🤖 Customer Support AI Agent (ADK 2.0 + Agents CLI)
+
 # customer-support-agent
 
 Simple ReAct agent
